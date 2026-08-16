@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Tennis Maze",
+    "slug": "tennis-maze-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Tennis Maze",
+      "shortName": "Tennis",
+      "description": "Tennis dans un labyrinthe !",
+      "backgroundColor": "#1a4a1a",
+      "themeColor": "#1a4a1a",
+      "display": "standalone",
+      "orientation": "portrait"
+    }
+  }
+}
